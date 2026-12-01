@@ -1646,7 +1646,8 @@ ul {
 }
 
 .legal-page__bar {
-  background: var(--primary-header);
+  background: var(--white);
+  border-bottom: 1px solid #e4e7ec;
   padding: 20px 0;
 }
 
@@ -1669,10 +1670,10 @@ ul {
 
 .legal-page__actions a,
 .legal-page__actions button {
-  color: var(--white);
+  color: var(--primary-header);
   font: 500 16px var(--font-inter);
   background: none;
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--primary-header);
   border-radius: 999px;
   padding: 8px 16px;
   text-decoration: none;
