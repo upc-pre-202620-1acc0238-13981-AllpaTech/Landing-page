@@ -1638,3 +1638,38 @@ ul {
     justify-content: center;
   }
 }
+
+/* Terms and Privacy */
+.legal {
+  background: var(--bg-alt);
+}
+
+.legal__layout {
+  display: grid;
+  gap: 48px;
+}
+
+.legal__intro {
+  margin: 0;
+  font-size: 18px;
+}
+
+.legal__doc h2 {
+  margin-bottom: 16px;
+}
+
+.legal__doc h3 {
+  margin: 24px 0 8px;
+  font-size: 18px;
+  color: var(--green-label);
+}
+
+.legal__doc p {
+  margin: 0;
+  color: var(--text-dark);
+  line-height: 1.7;
+}
+
+.legal__doc {
+  scroll-margin-top: 96px;
+}
